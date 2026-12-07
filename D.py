@@ -20,3 +20,6 @@ class D:
 
     def MD2(self) -> None:
         print("MD2")
+        
+    def MD4(self) -> None:
+        print("MD4")
