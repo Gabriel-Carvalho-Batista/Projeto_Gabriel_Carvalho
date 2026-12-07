@@ -23,3 +23,6 @@ class A:
 
     def MA3(self) -> None:
         print("Alteração a classe A partir do clone")
+
+    def getSoma(self, a: int, b: int) -> int:
+        return a + b
