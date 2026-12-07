@@ -20,3 +20,6 @@ class C:
 
     def MC2(self) -> None:
         print("MC2")
+
+    def MC3(self) -> None:
+        print("MC3")
