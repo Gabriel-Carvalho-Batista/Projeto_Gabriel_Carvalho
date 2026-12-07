@@ -20,3 +20,6 @@ class A:
 
     def MA2(self) -> None:
         print("MA2")
+
+    def MA3(self) -> None:
+        print("Alteração a classe A partir do clone")
