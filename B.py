@@ -20,3 +20,6 @@ class B:
 
     def MB2(self) -> None:
         print("MB2")
+
+    def MB3(self) -> None:
+        print("MB3")
